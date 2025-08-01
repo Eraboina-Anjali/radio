@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TSRTC General Bus Pass Application</title>
+  <style>
+    body
+    {
+    .container
+            width="80";
+        margin:auto;
+        border=2px solid red;
+        padding=20px;
+        background-color:shade of blue;
+    }
+       h2
+   {
+    text-align:center;
+    background-color:white;
+    padding:15px;
+    color:black;
+    border-radius:8px;
+   }
+   table
+   {
+    width:100;
+    border-collapse:collapse;
+    margin-top:10px;
+   }
+   th
+   {
+    background-color:blue;
+    color:blue;
+    padding:30px;
+    text-algin:left;
+   }
+   td
+      {
+    padding:10px;
+   }
+   input select
+   {
+    width:90;
+    padding:6px;
+    margin-top:4px;
+   }
+   .section-title
+    background-color: white;
+    color:white;
+    font-weight:blod;
+    padding:18px;
+   }
+   .buttons
+   {
+    margin-top=20px;
+    text-algin:left;
+   }
+   .btn
+   {
+    padding: 10px 20px;
+    margin-right:10px;
+    font-size:16px;
+    border:none;
+    color:white;
+    cursor:pointer;
+   }
+   .btn
+   {
+    padding: 10px 20px;
+    margin-right:10px;
+    font-size:16px;
+    border=none;
+    color: white;
+    cursor:pointer;
+   }
+   .btn-print
+   {
+    background-color: red;
+   }
+   .btn-download
+   {
+    background-color:green;
+   }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <center>
+        <img src="https://th-i.thgim.com/public/migration_catalog/article10538854.ece/alternates/FREE_1200/13hyskm06-TSRTChy14TSRTC-emblem.jp.jpg" alt="TGS RTC" height="80"
+    >
+  <h1 style="color:blue";>TELANGANA STATE ROAD TRANSPORT CORPORATION</h1>
+  <h2 style="color:black";> GENERAL BUS PASS APPLICATION </h2>
+    </center>
+
+  <!-- Applicant Details -->
+   <center>
+    <div class="section-title"</div>
+
+  <div class="section-title">Applicant Details</div>
+  <table border="1">
+    <tr>
+      <td>Name:<br><input type="text"></td>
+      <td>Date of Birth:<br><input type="date"></td>
+      <td>Age As on:<br><input type="text"></td>
+      <td>Gender:<br>
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Male
+      </td>
+    </tr>
+    <tr>
+      <td>Father's / Guardian's Name:<br><input type="text"></td>
+      <td>Aadhaar No:<br><input type="text"></td>
+      <td>Email ID:<br><input type="email"></td>
+      <td>Phone:<br><input type="text"></td>
+    </tr>
+  </table>
+
+  <!-- Residential Address -->
+  <div class="section-title">Residential Address Details</div>
+  <table border="1">
+    <tr>
+      <td>Appears Address:<br><input type="text"></td>
+      <td>Mandal:<br><input type="text" value="HYDERABAD"></td>
+      <td>Village:<br><input type="text" value="HYDERABAD"></td>
+      <td>District:<br><input type="text" value="HYDERABAD"></td>
+    </tr>
+    </table>
+    <!--Payment Mode-->
+    <div class="section-title">Payment Mode</div>
+    <table border="2"
+    <tr>
+        <form>
+           <label for "payment">Choose Payment Method:</label>
+            <select id="Payment" name="Payment">
+           <option value=""> Select Payment</option>
+           <option value="phonepay">phonepay</option>
+           <option value="gpay">gpay</option>
+           <option value="paytm">Paytm</option>
+           <option value="cerdit">cerdit</option>
+           <option value="debit">debit</option>
+            <option value="cash at counter">cash at counter</option>
+            </select>
+        </form>
+    </tr>
+    </table>
+    </div>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <button class="btn btn-print">PRINT</button>
+    <button class="btn btn-download">DOWNLOAD</button>
+  </div>
+</center>
+</body>
+</html>
